@@ -14,7 +14,7 @@ final class WPC_Admin {
     }
     public function assets(string $hook): void {
         if ($hook !== 'tools_page_' . self::PAGE) { return; }
-        wp_enqueue_style('wpc-cleanup', plugins_url('assets/css/admin.css', dirname(__DIR__) . '/wordpress-cleanup.php'), [], '0.1.0');
+        wp_enqueue_style('wpc-cleanup', plugins_url('assets/css/admin.css', dirname(__DIR__) . '/wordpress-cleanup.php'), ['dashicons'], '0.1.0-ui2');
     }
     private function guard(string $action): void {
         if (!current_user_can('manage_options') || is_multisite()) { wp_die(esc_html__('Access denied or multisite is unsupported.', 'wordpress-cleanup'), '', ['response'=>403]); }
