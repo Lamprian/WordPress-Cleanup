@@ -4,7 +4,9 @@
     --wpc-muted: #52647a;
     --wpc-border: #dce4ee;
     --wpc-blue: #205da8;
-    max-width: 1280px;
+    max-width: none;
+    width: auto;
+    margin: 20px 20px 0 0;
     color: var(--wpc-ink);
 }
 .wpc-wrap *, .wpc-wrap *::before, .wpc-wrap *::after { box-sizing: border-box; }
@@ -53,6 +55,7 @@
 .wpc-ids { overflow-wrap: anywhere; max-height: 160px; overflow-y: auto; background: #fff; border: 1px solid var(--wpc-border); padding: 12px; border-radius: 6px; }
 @media (max-width: 1000px) { .wpc-form { grid-template-columns: repeat(2, minmax(0, 1fr)); } .wpc-form button { justify-self: start; } }
 @media (max-width: 782px) {
+    .wpc-wrap { margin: 12px 10px 0 0; }
     .wpc-header { padding: 20px; }
     .wpc-card { padding: 16px; }
     .wpc-grid { gap: 10px; }
@@ -61,4 +64,17 @@
     .wpc-grid, .wpc-form { grid-template-columns: minmax(0, 1fr); }
     .wpc-form button, .wpc-confirm button { width: 100%; }
     .wpc-header h1 { font-size: 23px; }
+}
+
+@media (min-width: 1440px) {
+    .wpc-form { grid-template-columns: minmax(260px, 1.2fr) minmax(220px, 1fr) auto; }
+}
+
+/* Πλήρες διαθέσιμο πλάτος, χωρίς να επηρεάζεται το μενού του WordPress. */
+#wpbody-content > .wrap.wpc-wrap,
+#wpbody-content .wrap.wpc-wrap {
+    box-sizing: border-box;
+    max-width: none !important;
+    width: auto !important;
+    min-width: 0;
 }

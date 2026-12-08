@@ -14,7 +14,11 @@ final class WPC_Admin {
     }
     public function assets(string $hook): void {
         if ($hook !== 'tools_page_' . self::PAGE) { return; }
-        wp_enqueue_style('wpc-cleanup', plugins_url('assets/css/admin.css', dirname(__DIR__) . '/wordpress-cleanup.php'), ['dashicons'], '0.1.0-ui2');
+        // Ανανέωση της cache μόνο όταν αλλάζει το περιεχόμενο του CSS.
+        $css_file = dirname(__DIR__) . '/assets/css/admin.css';
+        $css_hash = is_readable($css_file) ? hash_file('sha256', $css_file) : false;
+        $css_version = $css_hash ? substr($css_hash, 0, 12) : '0.1.0-ui3';
+        wp_enqueue_style('wpc-cleanup', plugins_url('assets/css/admin.css', dirname(__DIR__) . '/wordpress-cleanup.php'), ['dashicons'], $css_version);
     }
     private function guard(string $action): void {
         if (!current_user_can('manage_options') || is_multisite()) { wp_die(esc_html__('Access denied or multisite is unsupported.', 'wordpress-cleanup'), '', ['response'=>403]); }
