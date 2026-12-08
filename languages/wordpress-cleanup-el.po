@@ -1,0 +1,104 @@
+msgid ""
+msgstr "Project-Id-Version: WordPress Cleanup 0.1.0\nLanguage: el\nContent-Type: text/plain; charset=UTF-8\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Access denied or multisite is unsupported."
+msgstr "Δεν επιτρέπεται η πρόσβαση ή δεν υποστηρίζεται το Multisite."
+
+msgid "Back up your database before cleanup. Deletion is permanent. Test on staging first."
+msgstr "Δημιουργήστε αντίγραφο ασφαλείας πριν από τον καθαρισμό. Η διαγραφή είναι οριστική. Δοκιμάστε πρώτα σε staging."
+
+msgid "Batch completed. See history for deleted and skipped items."
+msgstr "Η παρτίδα ολοκληρώθηκε. Δείτε το ιστορικό για τις διαγραφές και τις παραλείψεις."
+
+msgid "Batch limit"
+msgstr "Όριο παρτίδας"
+
+msgid "Category"
+msgstr "Κατηγορία"
+
+msgid "Cleanup history (last 50 batches)"
+msgstr "Ιστορικό καθαρισμού (50 τελευταίες παρτίδες)"
+
+msgid "Cleanup preview"
+msgstr "Προεπισκόπηση καθαρισμού"
+
+msgid "Database maintenance with explicit preview and confirmation."
+msgstr "Συντήρηση βάσης δεδομένων με προεπισκόπηση και επιβεβαίωση."
+
+msgid "Database tables (read-only)"
+msgstr "Πίνακες βάσης (μόνο ανάγνωση)"
+
+msgid "Date"
+msgstr "Ημερομηνία"
+
+msgid "Delete previewed items"
+msgstr "Διαγραφή εγγραφών προεπισκόπησης"
+
+msgid "Deleted"
+msgstr "Διαγράφηκαν"
+
+msgid "Engine"
+msgstr "Μηχανή"
+
+msgid "Estimated rows"
+msgstr "Εκτιμώμενες εγγραφές"
+
+msgid "Estimated table size"
+msgstr "Εκτιμώμενο μέγεθος πινάκων"
+
+msgid "Expired local transients"
+msgstr "Ληγμένα τοπικά transients"
+
+msgid "I have a backup and understand deletion is permanent."
+msgstr "Έχω αντίγραφο ασφαλείας και κατανοώ ότι η διαγραφή είναι οριστική."
+
+msgid "Invalid or expired preview, or another cleanup is running. Check history and try again."
+msgstr "Μη έγκυρη ή ληγμένη προεπισκόπηση ή εκτελείται άλλος καθαρισμός. Ελέγξτε το ιστορικό και δοκιμάστε ξανά."
+
+msgid "Matching tables"
+msgstr "Πίνακες βάσης"
+
+msgid "Minimum age (days; ignored for expired transients)"
+msgstr "Ελάχιστη ηλικία (ημέρες· δεν ισχύει για ληγμένα transients)"
+
+msgid "Multisite is not supported in this release."
+msgstr "Το Multisite δεν υποστηρίζεται σε αυτή την έκδοση."
+
+msgid "Old automatic drafts"
+msgstr "Παλαιά αυτόματα προσχέδια"
+
+msgid "Old spam comments"
+msgstr "Παλαιά ανεπιθύμητα σχόλια"
+
+msgid "Old trashed comments"
+msgstr "Παλαιά σχόλια στον κάδο"
+
+msgid "Post/page revisions"
+msgstr "Αναθεωρήσεις άρθρων και σελίδων"
+
+msgid "Preview batch"
+msgstr "Προεπισκόπηση παρτίδας"
+
+msgid "Preview expires after 10 minutes. Items are checked again before removal."
+msgstr "Η προεπισκόπηση λήγει σε 10 λεπτά. Οι εγγραφές επανελέγχονται πριν από τη διαγραφή."
+
+msgid "Show candidate IDs / option names"
+msgstr "Εμφάνιση ID / ονομάτων options"
+
+msgid "Size"
+msgstr "Μέγεθος"
+
+msgid "Skipped"
+msgstr "Παραλείφθηκαν"
+
+msgid "Table"
+msgstr "Πίνακας"
+
+msgid "Transient cleanup is disabled when an external object cache is active."
+msgstr "Ο καθαρισμός transients απενεργοποιείται όταν υπάρχει εξωτερική object cache."
+
+msgid "WordPress Cleanup"
+msgstr "WordPress Cleanup"
+
+msgid "candidates"
+msgstr "υποψήφιες εγγραφές"

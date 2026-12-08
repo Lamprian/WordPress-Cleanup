@@ -1,0 +1,104 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Access denied or multisite is unsupported."
+msgstr ""
+
+msgid "Back up your database before cleanup. Deletion is permanent. Test on staging first."
+msgstr ""
+
+msgid "Batch completed. See history for deleted and skipped items."
+msgstr ""
+
+msgid "Batch limit"
+msgstr ""
+
+msgid "Category"
+msgstr ""
+
+msgid "Cleanup history (last 50 batches)"
+msgstr ""
+
+msgid "Cleanup preview"
+msgstr ""
+
+msgid "Database maintenance with explicit preview and confirmation."
+msgstr ""
+
+msgid "Database tables (read-only)"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Delete previewed items"
+msgstr ""
+
+msgid "Deleted"
+msgstr ""
+
+msgid "Engine"
+msgstr ""
+
+msgid "Estimated rows"
+msgstr ""
+
+msgid "Estimated table size"
+msgstr ""
+
+msgid "Expired local transients"
+msgstr ""
+
+msgid "I have a backup and understand deletion is permanent."
+msgstr ""
+
+msgid "Invalid or expired preview, or another cleanup is running. Check history and try again."
+msgstr ""
+
+msgid "Matching tables"
+msgstr ""
+
+msgid "Minimum age (days; ignored for expired transients)"
+msgstr ""
+
+msgid "Multisite is not supported in this release."
+msgstr ""
+
+msgid "Old automatic drafts"
+msgstr ""
+
+msgid "Old spam comments"
+msgstr ""
+
+msgid "Old trashed comments"
+msgstr ""
+
+msgid "Post/page revisions"
+msgstr ""
+
+msgid "Preview batch"
+msgstr ""
+
+msgid "Preview expires after 10 minutes. Items are checked again before removal."
+msgstr ""
+
+msgid "Show candidate IDs / option names"
+msgstr ""
+
+msgid "Size"
+msgstr ""
+
+msgid "Skipped"
+msgstr ""
+
+msgid "Table"
+msgstr ""
+
+msgid "Transient cleanup is disabled when an external object cache is active."
+msgstr ""
+
+msgid "WordPress Cleanup"
+msgstr ""
+
+msgid "candidates"
+msgstr ""
